@@ -88,6 +88,7 @@ export function useMetronome() {
     if (!engineRef.current) return;
     engineRef.current.stop();
     setSessionState('idle');
+    setElapsedSeconds(0);
   }, []);
 
   const incrementSpm = useCallback((delta: number) => {
